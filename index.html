@@ -1,8 +1,12 @@
-<link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#4F46E5">
-<link rel="apple-touch-icon" href="/icons/icon-192.png"><!DOCTYPE html>
-<html lang="en">
   <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Creator</title>
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#4F46E5">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link href="./dist/main-BBH4KZVP.css" rel="stylesheet">
+</head>  
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Web Creator</title>
@@ -14,12 +18,7 @@
     )
   </script>
   <script>
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js');
-  });
-}
-</script>
+
   <body><script>;(() => {
   const installed = Symbol.for('web-creator:anchor-navigation')
   if (document[installed]) return
@@ -80,3 +79,10 @@ if ('serviceWorker' in navigator) {
    <script src="./dist/main-PYE7PSPZ.js"></script>
   </body>
 </html>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js');
+  });
+}
+</script>
