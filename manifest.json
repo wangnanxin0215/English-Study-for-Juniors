@@ -1,11 +1,41 @@
 {
-  "background_color": "#ffffff",
-  "dir": "ltr",
+  "name": "Junior English Study",
+  "short_name": "JuniorEnglish",
+  "description": "Fun and interactive English study app for juniors. Speaking, listening practice.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "name": "wangnanxin0215.github",
-  "orientation": "any",
-  "scope": "/",
-  "short_name": "wangnanxin0215.github",
-  "start_url": "/",
-  "theme_color": "#ffffff"
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#4F46E5",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["education"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
 }
