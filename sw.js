@@ -1,5 +1,5 @@
 /* Junior English Study - Service Worker for GitHub Pages subpath */
-const CACHE_NAME = 'junior-english-v1';
+const CACHE_NAME = 'junior-english-v2';
 const ASSETS = [
   './',
   './index.html',
