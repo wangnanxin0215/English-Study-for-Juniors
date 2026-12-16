@@ -4,18 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Junior English Study</title>
-  <link rel="manifest" href="./manifest.json">
+  <link rel="manifest" href="./manifest.json?v=20261216">
   <meta name="theme-color" content="#4F46E5">
   <link rel="apple-touch-icon" href="./icon-192.png">
-  <link href="./dist/main.css" rel="stylesheet">
+  <link href="./dist/main.css?v=20261216" rel="stylesheet">
 </head>
 <body>
   <div id="app"></div>
-  <script src="./dist/main.js"></script>
+  <script src="./dist/main.js?v=20261216"></script>
   <script>
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('./sw.js');
+        navigator.serviceWorker.register('./sw.js?v=20261216');
       });
     }
   </script>
